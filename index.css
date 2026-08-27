@@ -1,0 +1,20 @@
+#gameboard{
+    display: grid;
+    height: 60vh;
+    width: 520px;
+}
+.outterRow{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.outterSquare{
+    display: grid;
+    border: 1px solid;
+}
+.innerRow{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.innerSquare{
+    border: 1px solid;
+}
